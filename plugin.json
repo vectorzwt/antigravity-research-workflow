@@ -1,0 +1,14 @@
+{
+  "name": "antigravity-research-workflow",
+  "displayName": "Research Project Workflow",
+  "version": "1.0.0",
+  "author": "vectorzwt",
+  "repository": "https://github.com/vectorzwt/antigravity-research-workflow",
+  "logo": "assets/logo.svg",
+  "description": "Long-horizon scientific research workflow for Antigravity: structured PROJECT.md + docs/ memory, research integrity rules, four lifecycle skills (init, sync, remote experiment logging, paper traceability), and two lightweight hooks (post-compaction verbatim rehydration + SessionStart staleness check).",
+  "suggestedPrompts": [
+    "/init-project Initialize this research workspace with AGENTS.md, PROJECT.md, docs/, and .agents/rules/",
+    "/sync-project Distill verified decisions and milestone updates from this session into PROJECT.md and docs/",
+    "/paper-trace Audit the numbers and tables in my manuscript draft against docs/paper_map.md and raw logs"
+  ]
+}

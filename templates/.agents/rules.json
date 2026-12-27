@@ -1,0 +1,8 @@
+{
+  "entries": [
+    {
+      "path": "../<primary-project-folder>/.agents/rules",
+      "include_only": ["experiment-integrity.md"]
+    }
+  ]
+}
